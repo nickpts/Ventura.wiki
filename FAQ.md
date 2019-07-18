@@ -17,4 +17,4 @@ Except for one. Entropy is no longer provided solely from the computer, but from
 Unfortunately it does, those requests take at least 100ms each. However, those are considered the ultimate sources of entropy.
 
 ### So?
-Local entropy sources from the computer are still available. The generator can be started with with either group or both. 
+Local entropy sources from the computer are still available. The generator can be started with either group or both. 
