@@ -14,7 +14,7 @@ Nope. Ventura implements the improvements suggested in [How to Eat your Entropy 
 Except for one. Entropy is no longer provided solely from the computer, but from remote sources as well. Random bytes from atmospheric, radiation and weather sources are retrieved from REST apis to seed the generator.
 
 ### Doesn't this slow down the PRNG?
-Unfortunately it does, those requests take at least 100ms each. 
+Unfortunately it does, those requests take at least 100ms each. However, those are considered the ultimate sources of entropy.
 
 ### So?
 Local entropy sources from the computer are still available. The generator can be started with with either group or both. 
