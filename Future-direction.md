@@ -1,0 +1,3 @@
+* A few suggestions from the Dodis et al paper could not be implemented due to the advanced math used. If someone can help turn these into algorithms, please get in touch.
+* Increase performance by using Span<T> and `stackalloc` so that byte arrays are placed in the stack instead of in the managed head.
+* Remote sources currently fail silently, might enable notifications and registering of event hanlders if a remote source fails.
